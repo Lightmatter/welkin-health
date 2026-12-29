@@ -65,11 +65,11 @@ class Client(Session):
         patient.delete()  # Delete
 
         ### User methods
-        user = client.User(username="bar", email="bar@foo.com").create()  # Create
+        user = welkin.User(username="bar", email="bar@foo.com").create()  # Create
 
         user = welkin.User(id="301b2895-cbf0-4cac-b4cf-1d082faee95c").get()  # Read
         users = welkin.Users().get()  # Read all/list
-        uasers = welkin.Users().get(
+        users = welkin.Users().get(
             search="foo", region="east-coast", seat_assigned=True, user_state="ACTIVE"
         )  # Filtered read all/list
 
