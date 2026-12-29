@@ -121,7 +121,7 @@ def find_model_id(instance: Collection | Resource, model_name: str) -> str:
     """Recursively traverse the `_parent` chain searching for a model id.
 
     Args:
-        instance (Union[Collection, Resource]): The instanceect instance to inspect.
+        instance (Union[Collection, Resource]): The instance object to inspect.
         model_name (str): The class name of the model to find.
 
     Raises:
